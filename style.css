@@ -12,12 +12,26 @@ body {
     width: 100%;
 }
 body {
-    background-color: white;
     font-family: "Plus Jakarta Sans", sans-serif;
-    padding-top: 52px;
+    padding-top: 46px;
 }
+.section-layout-1 {
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    width: 100%;
+    height: 31rem;
+}
+.section-layout-2 {
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    width: 100%;
+    height: 31.3rem;
+}
+
 .navbar {
-    background-color:rgba(0, 0, 0, 0.9) ;
+    background-color: rgba(0, 0, 0, 0.9);
     position: fixed;
     width: 100%;
     display: none;
@@ -60,8 +74,9 @@ body {
     height: 18px;
     width: 18px;
 }
-.nav2-btnDiv i {
-    color: white;
+.btnDiv i {
+    margin-left: 13px;
+    color: lightgray;
 }
 .navbar-2 {
     background-color: rgba(0, 0, 0, 0.9);
@@ -70,7 +85,7 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 1rem 1rem;
+    padding: 0.8rem 1rem;
     top: 0;
     left: 0;
     right: 0;
@@ -87,12 +102,12 @@ body {
     align-items: center;
     gap: 20px;
 }
-.hero {
-    display: flex;
-    justify-content: center;
-    align-items: start;
-    width: 100%;
-    height: 31rem;
+.nav2-btnDiv i {
+    margin-left: 13px;
+    color: lightgray;
+}
+    
+#hero {
     background-size: cover;
     background-position: center;
     background-image: url("/images/hero_iphone_17_pro__dbaaq3mt8u2q_small_2x.jpg");
@@ -142,19 +157,13 @@ body {
     color: white;
 }
 
-.hero2 {
-    display: flex;
-    justify-content: center;
-    align-items: start;
-    width: 100%;
-    height: 30rem;
+#section-1-container {
     margin-top: 12px;
     background-size: cover;
     background-position: center;
-
     background-image: url("/images/hero_iphone_17__ekga3xh1n5aq_small_2x.jpg");
 }
-.hero2-text-btn {
+.section-1-text-btn {
     padding-top: 2.5rem;
     display: flex;
     flex-direction: column;
@@ -162,18 +171,18 @@ body {
     align-items: center;
     gap: 5px;
 }
-.hero2-text-btn h1 {
+.section-1-text-btn h1 {
     color: black;
     font-size: 1.9rem;
     font-weight: 500;
 }
-.hero2-text-btn h3 {
+.section-1-text-btn h3 {
     color: black;
     letter-spacing: -1px;
     font-size: 1.1rem;
     font-weight: 300;
 }
-.hero2-text-btn button {
+.section-1-text-btn button {
     font-weight: 100;
     font-family: "Plus Jakarta Sans", sans-serif;
     word-spacing: 2px;
@@ -186,7 +195,7 @@ body {
     font-size: 12px;
     font-weight: 600;
 }
-#hero2-btn2 {
+#section-1-btn2 {
     margin-left: 8px;
     width: 60px;
     background-color: transparent;
@@ -194,24 +203,19 @@ body {
     border: 1px solid #0076df;
 }
 
-#hero2-btn2:hover {
+#section-1-btn2:hover {
     background-color: #0076df;
     color: white;
 }
 
-.hero3 {
-    display: flex;
-    justify-content: center;
-    align-items: start;
-    width: 100%;
-    height: 30rem;
+#section-2-container {
     margin-top: 10px;
     background-size: cover;
     background-position: top;
 
     background-image: url("/images/hero_macbook_air_m5__eb1idggd120y_small_2x.jpg");
 }
-.hero3-text-btn {
+.section-2-text-btn {
     padding-top: 45px;
     display: flex;
     flex-direction: column;
@@ -219,17 +223,17 @@ body {
     align-items: center;
     gap: 5px;
 }
-.hero3-text-btn h1 {
+.section-2-text-btn h1 {
     color: black;
     font-size: 1.9rem;
     font-weight: 500;
 }
-.hero3-text-btn h3 {
+.section-2-text-btn h3 {
     color: black;
     font-size: 1.1rem;
     font-weight: 300;
 }
-.hero3-text-btn button {
+.section-2-text-btn button {
     font-weight: 100;
     font-family: "Plus Jakarta Sans", sans-serif;
     border: none;
@@ -241,7 +245,7 @@ body {
     font-size: 12px;
     font-weight: 600;
 }
-#hero3-btn2 {
+#section-2-btn2 {
     margin-left: 8px;
     width: 60px;
     background: transparent;
@@ -249,10 +253,116 @@ body {
     border: 1px solid #0076df;
 }
 
-#hero3-btn2:hover {
+#section-2-btn2:hover {
     background-color: #0076df;
     color: white;
 }
+
+.section-3-container {
+    width: 100%;
+    margin-top: 10px;
+    gap: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+#container-1 {
+    background-size: cover;
+    background-position: center;
+    background-image: url("/images/promo_ipad_air_m4__bgcv7t286k8y_small_2x.jpg");
+    padding-top: 35px;
+}
+#container-2 {
+    background-size: cover;
+    background-position: center;
+    background-image: url("/images/promo_macbook_pro__c9td9w1mc8ia_small_2x.jpg");
+    padding-top: 35px;
+    color: white;
+}
+#container-3 {
+    background-size: cover;
+    background-position: center;
+    background-image: url("/images/promo_apple_watch_series_11__gnlwqxe1jlu2_small_2x.jpg");
+    padding-top: 35px;
+}
+#container-4 {
+    background-size: cover;
+    background-position: center;
+    background-image: url("/images/promo_ipad_pro__emtduc920o02_small_2x.jpg");
+    padding-top: 35px;
+    color: white;
+}
+#container-5 {
+    background-size: cover;
+    background-position: center;
+    background-image: url("/images/promo_iphone_tradein__e4hrjxmgmf0i_small_2x.jpg");
+    padding-top: 35px;
+}
+#container-6 {
+    background-size: cover;
+    background-position: center;
+    background-image: url("/images/promo_apple_card__d8xz4kd4evwy_small_2x.jpg");
+    padding-top: 35px;
+}
+
+.section-3-text-btn {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+}
+.section-3-text-btn h1 {
+    font-size: 1.8rem;
+    font-weight: 500;
+}
+.section-3-text-btn h3 {
+    font-size: 1.1rem;
+    font-weight: 300;
+}
+.section-3-text-btn div {
+    margin-top: 6px;
+    display: flex;
+    gap: 10px;
+}
+
+.section-3-text-btn button {
+    font-weight: 100;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    word-spacing: 2px;
+    background-color: #0076df;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    height: 37px;
+    width: 110px;
+    font-size: 0.8rem;
+    font-weight: 400;
+}
+.section-3-text-btn button.section-3-btn2 {
+    margin-left: 8px;
+    width: 60px;
+    background-color: transparent;
+    color: #0076df;
+    border: 1px solid #0076df;
+}
+
+.section-3-text-btn button.section-3-btn2:hover {
+    background-color: #0076df;
+    color: white;
+}
+
+#section-3-c5-btn {
+    width: 150px;
+}
+#section-3-c6-btn {
+    width: 100px;
+}
+.section-3-tglogo {
+    height: 2.5rem;
+}
+
 @media (min-width: 768px) {
     body {
         padding-top: 43px;
@@ -264,7 +374,7 @@ body {
         display: none;
     }
 
-    .hero {
+    #hero {
         height: 36.3rem;
         gap: 10px;
         background-image: url(./images/hero_iphone_17_pro__dbaaq3mt8u2q_large.jpg);
@@ -289,52 +399,113 @@ body {
         margin-left: 15px;
         width: 75px;
     }
-    .hero2 {
+    #section-1-container {
         height: 36.3rem;
         gap: 10px;
         background-image: url(./images/hero_iphone_17__ekga3xh1n5aq_large.jpg);
     }
-    .hero2-text-btn h1 {
+    .section-1-text-btn h1 {
         font-size: 3.3rem;
         font-weight: 500;
     }
-    .hero2-text-btn h3 {
+    .section-1-text-btn h3 {
         font-size: 1.7rem;
         font-weight: 300;
     }
-    .hero2-text-btn button {
+    .section-1-text-btn button {
         margin-top: 10px;
         height: 45px;
         width: 135px;
         font-size: 1rem;
         font-weight: 300;
     }
-    #hero2-btn2 {
+    #section-1-btn2 {
         width: 75px;
     }
 
-    .hero3 {
+    #section-2-container {
         height: 36.3rem;
         gap: 10px;
         background-image: url(./images/hero_macbook_air_m5__eb1idggd120y_large.jpg);
     }
-    .hero3-text-btn h1 {
+    .section-2-text-btn h1 {
         font-size: 3.3rem;
         font-weight: 500;
     }
-    .hero3-text-btn h3 {
+    .section-2-text-btn h3 {
         font-size: 1.7rem;
         font-weight: 300;
     }
-    .hero3-text-btn button {
+    .section-2-text-btn button {
         margin-top: 10px;
         height: 45px;
         width: 135px;
         font-size: 1rem;
         font-weight: 300;
     }
-    #hero3-btn2 {
+    #section-2-btn2 {
         width: 75px;
+    }
+    .section-3-container {
+        padding: 0 3px;
+    }
+
+    #container-1 {
+        padding-top: 50px;
+        height: 36.3rem;
+        width: 49%;
+        gap: 10px;
+        background-image: url("/images/promo_ipad_air_m4__bgcv7t286k8y_large_2x.jpg");
+    }
+    #container-2 {
+        padding-top: 50px;
+        height: 36.3rem;
+        width: 49%;
+        gap: 10px;
+        background-image: url("/images/promo_macbook_pro__c9td9w1mc8ia_large_2x.jpg");
+    }
+    #container-3 {
+        padding-top: 50px;
+        height: 36.3rem;
+        width: 49%;
+        gap: 10px;
+        background-image: url("/images/promo_apple_watch_series_11__gnlwqxe1jlu2_large_2x.jpg");
+    }
+    #container-4 {
+        padding-top: 50px;
+        height: 36.3rem;
+        width: 49%;
+        gap: 10px;
+        background-image: url("/images/promo_ipad_pro__emtduc920o02_large.jpg");
+    }
+    #container-5 {
+        padding-top: 50px;
+        height: 36.3rem;
+        width: 49%;
+        gap: 10px;
+        background-image: url("/images/promo_iphone_tradein__e4hrjxmgmf0i_large_2x\ \(1\).jpg");
+    }
+    #container-6 {
+        padding-top: 50px;
+        height: 36.3rem;
+        width: 49%;
+        gap: 10px;
+        background-image: url("/images/promo_apple_card__d8xz4kd4evwy_large.jpg");
+    }
+    .section-3-text-btn h1 {
+        font-size: 2.3rem;
+    }
+    .section-3-text-btn h3 {
+        font-size: 1.3rem;
+    }
+    .section-3-text-btn button {
+        height: 37px;
+        width: 110px;
+        font-size: 0.8rem;
+        font-weight: 400;
+    }
+    .section-3-tglogo {
+        height: 3.3rem;
     }
 }
 
