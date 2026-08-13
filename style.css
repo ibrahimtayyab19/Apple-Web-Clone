@@ -106,7 +106,7 @@ body {
     margin-left: 13px;
     color: lightgray;
 }
-    
+
 #hero {
     background-size: cover;
     background-position: center;
@@ -507,6 +507,9 @@ body {
     .section-3-tglogo {
         height: 3.3rem;
     }
+  #section-3-br{
+    display: none;
+  }
 }
 
 /* .down-heading{
