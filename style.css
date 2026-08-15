@@ -15,14 +15,7 @@ body {
     font-family: "Plus Jakarta Sans", sans-serif;
     padding-top: 46px;
 }
-.section-layout-1 {
-    display: flex;
-    justify-content: center;
-    align-items: start;
-    width: 100%;
-    height: 31rem;
-}
-.section-layout-2 {
+.section-layout {
     display: flex;
     justify-content: center;
     align-items: start;
@@ -37,8 +30,8 @@ body {
     display: none;
     justify-content: center;
     align-items: center;
-    gap: 35px;
-    padding: 12px 160px;
+    gap: 2.2rem;
+    padding: 12px 10rem;
     top: 0;
     left: 0;
     right: 0;
@@ -48,22 +41,23 @@ body {
 }
 
 .logo {
-    height: 16px;
-    width: 13px;
+    height: 15px;
+    width: 12px;
 }
 
 .navItems {
     display: flex;
     align-items: center;
-    gap: 35px;
+    gap: 2.1rem;
 }
 
 .navItems a {
-    gap: 20px;
+    gap: 1.3rem;
     color: lightgray;
     text-decoration: none;
     font-size: 0.72rem;
     font-weight: 300;
+    flex-shrink: 0;
 }
 .btnDiv {
     display: flex;
@@ -362,7 +356,87 @@ body {
 .section-3-tglogo {
     height: 2.5rem;
 }
+footer{
+    margin: 12px 16px;
+}
+.footer-desc {
+    display: flex;
+    flex-direction: column;
+}
+.footer-desc p {
+    font-size: 0.72rem;
+    color: grey;
+}
+.footer-br {
+    display: none;
+}
+#trade-div {
+    padding-right: 20px;
+}
+.footer-desc div {
+    gap: 5px;
+    display: flex;
+}
+.footer-desc a {
+    color: rgb(48, 48, 48);
+}
 
+.horizontal-line,
+.horizontal-line-1 {
+    margin: 20px 0;
+    width: 100%;
+    height: 1px;
+    background-color: gainsboro;
+}
+.lists {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+}
+.lists summary {
+    font-size: 0.72rem;
+    margin: 6px 0;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+}
+
+.lists summary::-webkit-details-marker {
+    display: none;
+}
+.lists li {
+    color: gray;
+    margin-left: 18px;
+    list-style: none;
+    font-size: 0.72rem;
+    line-height: 1.8rem;
+}
+.lists li:hover {
+    cursor: pointer;
+    text-decoration: underline;
+}
+.desktop-lists {
+    display: none;
+}
+#footer-number{
+    margin-top:18px;
+    font-size: 0.72rem;
+    color: gray;
+}
+
+#footer-number a{
+    color: #0066cc;
+}
+#footer-end{
+    padding-right: 40px;
+    padding-bottom: 20px;
+    color: gray;
+} 
+#footer-end p{
+    font-size: 0.7rem;
+    line-height: 25px;
+    word-spacing: 4px;
+}
 @media (min-width: 768px) {
     body {
         padding-top: 43px;
@@ -507,18 +581,50 @@ body {
     .section-3-tglogo {
         height: 3.3rem;
     }
-  #section-3-br{
-    display: none;
-  }
+    #section-3-br {
+        display: none;
+    }
+    footer {
+        margin: 12px 230px;
+    }
+    footer p {
+        font-size: 0.73rem;
+    }
+    .lists {
+        display: none;
+    }
+    .desktop-lists {
+        margin-top: 18px;
+        display: flex;
+    }
+    .desktop-column {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        flex: 1;
+    }
+    .desktop-group {
+        display: block;
+    }
+    .desktop-group h4 {
+        margin: 0 0 10px 0;
+        font-size: 0.72rem;
+        font-weight: 600;
+        color: black;
+    }
+    .desktop-group li {
+        font-size: 0.72rem;
+        line-height: 1.4rem;
+        color: gray;
+        list-style: none;
+    }
+    .desktop-group li:hover {
+        cursor: pointer;
+        text-decoration: underline;
+    }
+    #footer-end{
+        display: flex;
+        justify-content: space-between;
+        padding-right: 0;
+    }
 }
-
-/* .down-heading{
-    width: 100vw;
-    height: 100vh;
-    background-color: #f5f5f7;
-}
-.down-heading h1{
-    font-size: 80px;
-    padding-left: 40px;
-    padding-top: 50px;
-} */
